@@ -28,8 +28,9 @@
   <div class="footer-bottom">
     <span>© 2026 Vertex Exchange CRYPTO AND CURRENCY ECHANGE</span>
     <span>Built BY KARTIKEYAN DINKER DUBEY</span>
+<a href="#home" class="to-top" aria-label="Back to top">↑</a>
   </div>
 </footer>
 
-<a href="#home" class="to-top" aria-label="Back to top">↑</a>
+
 </main>
