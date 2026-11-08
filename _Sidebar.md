@@ -16,10 +16,6 @@
 - Backend
 - Database
 
-**Project**
-- 5th Semester Live Project
-- SRM University Delhi-NCR, Sonipat
+
 
 ---
-
-⚠️ *Academic project. Crypto carries risk. Not financial advice.*
